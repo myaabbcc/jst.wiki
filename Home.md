@@ -2,6 +2,12 @@
 
 九色腾最新入口网址：http://www.avjst.com
 
-九色腾最新地址：https://www.55jst.com/
+九色腾最新地址：
+
+https://www.77jst.com/
+
+https://www.88jst.com/
+
+https://www.55jst.com/(失效)
 
 【注意：除入口网址外，所有主站地址均采用 https 加密通讯，如有部分地区使用http打不开请带上https即可】
